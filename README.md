@@ -63,7 +63,7 @@ This version recreates the early-2010s portal feel with turquoise navigation, gl
 
 ## Replacing an existing deployment
 
-The Team page has been removed. Delete `team.html` from your existing GitHub repository before uploading this update; uploading a ZIP’s extracted contents does not delete old files. You can also remove the old `assets/team/` folder. All Team navigation links have been removed from the eight remaining pages.
+The Team page has been removed. Delete `team.html` from your existing GitHub repository before uploading this update; uploading a ZIP’s extracted contents does not delete old files. You can also remove the old `assets/team/` folder. All Team navigation links have been removed from the nine remaining pages.
 
 ## Original-era branding update
 
@@ -72,3 +72,9 @@ This release moves toward the original World of JumpStart portal aesthetic: illu
 New artwork: `assets/trilogy-compass-logo.png` (transparent logo) and `assets/adventure-world.png` (illustrated background). The uploaded original emblem is included as `assets/compass-reference.webp` for the favicon. The logo uses the existing site name, Jumpstart Games Trilogy. The Team page and its navigation remain removed.
 
 `classic.css` supplies the new theme on top of the shared responsive structure in `styles.css`. All artwork is included locally for GitHub Pages; there are no image-service calls at runtime.
+
+## Project Info & Credits update
+
+`project-info.html` contains the purpose of the community project, project ownership credited to ZephyrinaStorm, the owner’s stated NetDragon Websoft approval, original game-development credits, archive and wiki acknowledgements, and the support email. Ownership is described as ownership of the community project and website, without implying a transfer of the original games or trademarks. The approval is attributed to the project owner and does not invent a date, licence number, or scope.
+
+The new page is linked from navigation and footers across all nine pages. Upload `project-info.html` along with the updated HTML pages and `classic.css`; the full ZIP also includes all existing site assets. The Team page remains removed.
